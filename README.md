@@ -7,9 +7,6 @@
     <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+my+profile!;Have+a+look+around!&font=Fira%20Code&color=%238A2BE2&center=true&width=280&height=50">
 </p>
 <br>
-<p align="center">
-    <img id="preview" src="https://komarev.com/ghpvc/?username=drknzz&color=grey">
-</p>
 
 <h2 align="center">🧑‍💻 A little about me:</h2>
   - 🌱 Studying: Python, JavaScript, PHP, HTML, CSS, FastAPI, MySQL and Node.js
