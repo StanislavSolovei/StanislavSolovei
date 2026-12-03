@@ -18,37 +18,57 @@
   <br>
   - ⚡ Fact: In addition to programming, I am fond of table tennis, geography and history
 
-## 🛠️ Stack:
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
 ![Python](https://skillicons.dev/icons?i=python)
 ![JavaScript](https://skillicons.dev/icons?i=javascript)
+![TypeScript](https://skillicons.dev/icons?i=typescript)
 ![PHP](https://skillicons.dev/icons?i=php)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-<img src="https://confidence-tech.com/assets/images/stack/151df7-fastapi.svg" alt="FastAPI" width="48"/>
-![MySQL](https://skillicons.dev/icons?i=mysql)
+![C#](https://skillicons.dev/icons?i=cs)
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
+
+### ⚙️ Frameworks & Runtime
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
 ![Node.js](https://skillicons.dev/icons?i=nodejs)
-![CS](https://skillicons.dev/icons?i=cs)
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Discord.svg" alt="Discord" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Figma-Dark.svg" alt="Figma" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/GCP-Dark.svg" alt="Google-Cloud" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Git.svg" alt="Git" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Github-Dark.svg" alt="GitHub" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Gmail-Dark.svg" alt="Gmail" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Instagram.svg" alt="Instagram" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/LinkedIn.svg" alt="LinkedIn" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Photoshop.svg" alt="Photoshop" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Powershell-Dark.svg" alt="Powershell" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/PyCharm-Dark.svg" alt="Pycharm" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/RobloxStudio.svg" alt="RobloxStudio" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Twitter.svg" alt="Twitter" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/TypeScript.svg" alt="TypeScript" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Unity-Dark.svg" alt="Unit" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/VSCode-Dark.svg" alt="VSC" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/VisualStudio-Dark.svg" alt="VS" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Windows-Dark.svg" alt="Windows" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Wordpress.svg" alt="Wordpress" width="48"/>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/Linux-Dark.svg" alt="Linux" width="48"/>
-<img src="https://user-images.githubusercontent.com/16964652/66596008-f4e3ed80-eb50-11e9-9a8a-3e9a5adf4d7c.png" alt="XAML" width="48"/>
+![WordPress](https://skillicons.dev/icons?i=wordpress)
+
+### 🗄️ Databases
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+### 🔧 Development Tools
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Visual Studio](https://skillicons.dev/icons?i=visualstudio)
+![PyCharm](https://skillicons.dev/icons?i=pycharm)
+![PowerShell](https://skillicons.dev/icons?i=powershell)
+
+### ☁️ Cloud & Operating Systems
+![Google Cloud](https://skillicons.dev/icons?i=gcp)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Windows](https://skillicons.dev/icons?i=windows)
+
+### 🎨 Design & Graphics
+![Figma](https://skillicons.dev/icons?i=figma)
+![Photoshop](https://skillicons.dev/icons?i=ps)
+
+### 🎮 Game Development
+![Unity](https://skillicons.dev/icons?i=unity)
+![Roblox Studio](https://skillicons.dev/icons?i=robloxstudio)
+
+### 📱 Platforms & Communication
+![Discord](https://skillicons.dev/icons?i=discord)
+![Gmail](https://skillicons.dev/icons?i=gmail)
+![Instagram](https://skillicons.dev/icons?i=instagram)
+![LinkedIn](https://skillicons.dev/icons?i=linkedin)
+![X](https://skillicons.dev/icons?i=twitter)
+
+### 🖥️ Other Technologies
+![XAML](https://img.shields.io/badge/XAML-0C54C2?style=for-the-badge&logo=windows&logoColor=white)
+
 <center>
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzVqamQzdHE1YW1xd2dhcmZrdXBveDU4emdzajE5aTlibjh1N2plcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UC8DbMqXvkpd6/giphy.gif">
 </center>
