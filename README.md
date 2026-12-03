@@ -79,7 +79,7 @@
 
 ### 🖥️ Other Technologies
 
-![XAML](https://img.shields.io/badge/XAML-0C54C2?style=for-the-badge&logo=windows&logoColor=white)
+<img src="https://user-images.githubusercontent.com/16964652/66596008-f4e3ed80-eb50-11e9-9a8a-3e9a5adf4d7c.png" alt="XAML" width="48"/>
 
 </div>
 
