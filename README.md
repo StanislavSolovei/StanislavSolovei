@@ -19,9 +19,13 @@
   - ⚡ Fact: In addition to programming, I am fond of table tennis, geography and history
 
 
+
+<div align="center">
+
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
+
 ![Python](https://skillicons.dev/icons?i=python)
 ![JavaScript](https://skillicons.dev/icons?i=javascript)
 ![TypeScript](https://skillicons.dev/icons?i=typescript)
@@ -31,14 +35,17 @@
 ![CSS3](https://skillicons.dev/icons?i=css)
 
 ### ⚙️ Frameworks & Runtime
+
 ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 ![Node.js](https://skillicons.dev/icons?i=nodejs)
 ![WordPress](https://skillicons.dev/icons?i=wordpress)
 
 ### 🗄️ Databases
+
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 
 ### 🔧 Development Tools
+
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
 ![VS Code](https://skillicons.dev/icons?i=vscode)
@@ -47,19 +54,23 @@
 ![PowerShell](https://skillicons.dev/icons?i=powershell)
 
 ### ☁️ Cloud & Operating Systems
+
 ![Google Cloud](https://skillicons.dev/icons?i=gcp)
 ![Linux](https://skillicons.dev/icons?i=linux)
 ![Windows](https://skillicons.dev/icons?i=windows)
 
 ### 🎨 Design & Graphics
+
 ![Figma](https://skillicons.dev/icons?i=figma)
 ![Photoshop](https://skillicons.dev/icons?i=ps)
 
 ### 🎮 Game Development
+
 ![Unity](https://skillicons.dev/icons?i=unity)
 ![Roblox Studio](https://skillicons.dev/icons?i=robloxstudio)
 
 ### 📱 Platforms & Communication
+
 ![Discord](https://skillicons.dev/icons?i=discord)
 ![Gmail](https://skillicons.dev/icons?i=gmail)
 ![Instagram](https://skillicons.dev/icons?i=instagram)
@@ -67,7 +78,11 @@
 ![X](https://skillicons.dev/icons?i=twitter)
 
 ### 🖥️ Other Technologies
+
 ![XAML](https://img.shields.io/badge/XAML-0C54C2?style=for-the-badge&logo=windows&logoColor=white)
+
+</div>
+
 
 <center>
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzVqamQzdHE1YW1xd2dhcmZrdXBveDU4emdzajE5aTlibjh1N2plcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UC8DbMqXvkpd6/giphy.gif">
